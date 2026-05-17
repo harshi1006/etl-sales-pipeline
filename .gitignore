@@ -1,0 +1,20 @@
+# Dataset - too large for GitHub
+data/
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# Airflow logs
+airflow_home/
+
+# OS files
+.DS_Store
+Thumbs.db
